@@ -51,5 +51,4 @@
 #pgvector/pgvector:pg16
 #maven:3.9-eclipse-temurin-21
 #eclipse-temurin:21-jre
-node:22
-nginx:alpine
+ollama/ollama:0.40.22
