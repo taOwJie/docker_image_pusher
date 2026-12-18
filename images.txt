@@ -52,4 +52,4 @@
 #maven:3.9-eclipse-temurin-21
 #eclipse-temurin:21-jre
 #ollama/ollama:0.40.22
-ai/kev:4b
+nvidia/cuda:12.8.1-runtime-ubuntu24.04
